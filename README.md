@@ -1,0 +1,3 @@
+# Workshop
+
+Initial project repository.
